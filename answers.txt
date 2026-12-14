@@ -1,0 +1,2 @@
+Q1: In this lab we just want to see the state change so it's not a big deal. In a production environment on singular check could fail for many reason and succeed after. It might create unecessary alerts and waste devs time.
+Q2: Only the web server was broken but one check checks the HTTP itself and the other needs  to fetch seed.txt through the webserver and if the HTTP is down then seed.txt is unreachable and can't be checked regardless.
